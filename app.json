@@ -1,0 +1,38 @@
+{
+  "expo": {
+    "name": "major-home",
+    "slug": "snack-d91ed618-98f8-4908-aae3-e91599c16641",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0a0f1e"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.marianmajor76.snackd91ed61898f84908aae3e91599c16641"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "a015730e-227a-4b04-86db-f225d6b610fe"
+      }
+    },
+    "plugins": [
+      "expo-font"
+    ]
+  }
+}
